@@ -10,7 +10,7 @@
 ![Size](https://img.shields.io/badge/Размер-0.75_MB-0f766e?style=flat-square)
 ![License](https://img.shields.io/badge/Лицензия-Freeware-1f2937?style=flat-square)
 
-[**Скачать Dashboard-1.0.dmg**](https://github.com/iceumbra-pro/Dashboard/releases/download/v1.0/Dashboard-1.0.dmg) | [**Официальный сайт**](https://iceumbra-pro.github.io) | [**YouTube**](https://www.youtube.com/@iceumbra-pro)
+[**Скачать Dashboard-1.0.dmg**](https://github.com/iceumbra-pro/Dashboard/releases/download/v1.0/Dashboard-1.0.dmg) | [**Страница на сайте**](https://iceumbra-pro.github.io/dashboard/) | [**YouTube**](https://www.youtube.com/@iceumbra-pro)
 
 </div>
 
@@ -20,7 +20,7 @@
 
 **Приборная панель (Dashboard)** - это лёгкий и быстрый **аналог Conky для macOS**: стильный системный виджет на рабочий стол, который показывает всю важную информацию о состоянии MacBook или iMac в реальном времени.
 
-Программа написана на чистом нативном **Swift, SwiftUI, AppKit, IOKit, Network и CoreWLAN** - без Electron, браузерных движков, рекламы, подписок и скрытой телеметрии. Установщик весит всего **0.75 МБ** и работает в формате **Universal Binary** (Apple Silicon M1/M2/M3/M4 на всех версиях и Intel до macOS 26 Tahoe, начиная с macOS 13 Ventura).
+Программа написана на чистом нативном **Swift, SwiftUI, AppKit, IOKit, Network и CoreWLAN** - без Electron, браузерных движков, рекламы, подписок и скрытой телеметрии. Установщик весит всего **0.75 МБ** и работает в формате **Universal Binary** (Apple Silicon (серия M): macOS 13 Ventura - 27 Golden Gate и выше; Intel: macOS 13 Ventura - 26 Tahoe).
 
 ## Скриншоты
 
@@ -60,7 +60,7 @@
 
 ## English Overview - Conky Alternative for macOS
 
-**Dashboard (Приборная панель)** is a lightweight, native macOS desktop system monitor widget inspired by **Conky for Linux**. Built purely with **Swift, SwiftUI, AppKit, IOKit, CoreWLAN, and Network** (no Electron, no ads, no trackers, no telemetry), packed into a **0.75 MB Universal Binary** for macOS 13 Ventura and later (Apple Silicon & Intel up to macOS 26 Tahoe).
+**Dashboard (Приборная панель)** is a lightweight, native macOS desktop system monitor widget inspired by **Conky for Linux**. Built purely with **Swift, SwiftUI, AppKit, IOKit, CoreWLAN, and Network** (no Electron, no ads, no trackers, no telemetry), packed into a **0.75 MB Universal Binary** (Apple Silicon (M-series): macOS 13 Ventura - 27 Golden Gate and later; Intel: macOS 13 Ventura - 26 Tahoe).
 
 - **Monitors in real time:** live clock, Wi-Fi / Bluetooth / AirDrop / DND indicators, CPU load, CPU temperature (°C), per-core bars, fan speed (RPM), top 5 CPU processes, top 5 RAM processes, kernel memory pressure, swap, network download/upload speed with persistent total counter, disk read/write speed and storage usage, battery status with top 3 energy impact apps, and system uptime.
 - **Customizable desktop widget:** 3 live languages (EN/UK/RU), 3 themes (Blue, White, Black), adjustable opacity (0%-100%), refresh interval (1-4 s), lock position (`Cmd+L`), smooth resize from any edge or corner, multi-display position memory, optional Launch at Login (off by default), and optional GitHub Releases update checks.
@@ -69,7 +69,7 @@
 
 ## Поддержка и обратная связь
 
-- Официальный сайт: [iceumbra-pro.github.io](https://iceumbra-pro.github.io)
+- Страница на сайте: [iceumbra-pro.github.io/dashboard/](https://iceumbra-pro.github.io/dashboard/)
 - YouTube (обзоры и обновления): [@iceumbra-pro](https://www.youtube.com/@iceumbra-pro)
 - Почта (обратная связь и PayPal): `infiniti.enterprise@outlook.com` (копируется в один клик в окне настроек)
 - Сообщить об ошибке или предложить идею: [GitHub Issues](https://github.com/iceumbra-pro/Dashboard/issues)
