@@ -62,7 +62,7 @@
 **Dashboard (Приборная панель)** is a lightweight, native macOS desktop system monitor widget inspired by **Conky for Linux**. Built purely with **Swift, SwiftUI, AppKit, IOKit, CoreWLAN, and Network** (no Electron, no ads, no trackers, no telemetry), packed into a **0.75 MB Universal Binary** (Apple Silicon (M-series): macOS 13 Ventura - 27 Golden Gate and later; Intel: macOS 13 Ventura - 26 Tahoe).
 
 - **Monitors in real time:** live clock, Wi-Fi / Bluetooth / AirDrop / DND indicators, CPU load, CPU temperature (°C), per-core bars, fan speed (RPM), top 5 CPU processes, top 5 RAM processes, kernel memory pressure, swap, network download/upload speed with persistent total counter, disk read/write speed and storage usage, battery status with top 3 energy impact apps, and system uptime.
-- **Customizable desktop widget:** 3 live languages (EN/UK/RU), 3 themes (Blue, White, Black), adjustable opacity (0%-100%), refresh interval (1-4 s), lock position (`Cmd+L`), smooth resize from any edge or corner, multi-display position memory, optional Launch at Login (off by default), and optional GitHub Releases update checks.
+- **Customizable desktop widget:** 3 live languages (EN/UK/RU), 3 themes (Blue, White, Black), adjustable opacity (0%-100%), refresh interval (1-4 s), lock position (`Cmd + L`), smooth resize from any edge or corner, multi-display position memory, optional Launch at Login (off by default), and optional GitHub Releases update checks.
 
 ---
 
